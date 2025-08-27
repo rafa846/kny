@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TUGAS_DARI_CHATGPT</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+    <div class="navbar">
+        <h3>TUGAS</h3>
+        <ul>
+            <a href="#">
+                <li>home</li>
+            </a>
+            <a href="about.html">
+                <li>about</li>
+            </a>
+            <a href="contact.html">
+                <li>contact</li>
+            </a>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <div class="menu">
+        <ul class="options">
+            <li class="option">
+                <i class="ph ph-house"></i>
+                <label class="text-ket">Home</label>
+            </li>
+            <a href="about.html">
+                <li class="option">
+                    <i class="ph ph-star"></i>
+                    <label class="text-ket">about</label>
+                </li>
+            </a>
+            <a href="contact.html">
+                <li class="option">
+                    <i class="ph ph-phone"></i>
+                    <label for="" class="text-ket">contact</label>
+                </li>
+            </a>
+
+        </ul>
+    </div>
+
+    <div class="con-text">
+        <h1 class="judul">WELCOME</h1>
+    </div>
+
+
+    <div class="con-img">
+        <img src="demon-slayer.png" alt="giyu" />
+    </div>
+
+    <div class="con-btn">
+        <div class="btn" onclick="playAudio()">
+            <p>Learn More</p>
+        </div>
+    </div>
+    <p class="play">Play Music</p>
+    <div class="con-music">
+        <div class="con-page">
+            <audio id="backsound" loop>
+                <source src="Kamado-Tanjiro-no-Uta-Piano-3.mp3" type="audio/mpeg">
+            </audio>
+            <button id="btn" onclick="playMusic()">▶</button>
+
+        </div>
+    </div>
+
+    <hr>
+    <h2 class="spoiler">SPOILERRR!!!!</h2>
+    <h1 class="spoiler">MVP CHARACTER💯💯💯</h1>
+    <div class="con-grid">
+        <div class="items">
+            <p class="char">Tanjirou</p>
+            <img src="tanjirou.jpg" alt="" id="giyu" class="utama">
+            <img src="akza.png" alt="" id="akaza" class="vilain">
+        </div>
+        <div class="items">
+            <p class="char">Sanemi</p>
+            <img src="sanemi.jpeg" alt="" id="sanemi" class="utama">
+            <img src="kokushibou.png" alt="" id="kokushibou" class="vilain">
+        </div>
+        <div class="items">
+            <p class="char">shinobu</p>
+            <img src="shinobu.jpg" alt="" id="shinobu" class="utama">
+            <img src="douma.png" alt="" id="douma" class="vilain">
+        </div>
+    </div>
+    <hr>
+    <h2 class="title-fav">🏀FAV CHARACTER🏀</h2>
+    <div class="con-pos-fav">
+        <div class="con-ket-fav">
+            <h1>AKAZAAA</h1>
+            <p class="upper">Upper moon 3</p>
+        </div>
+    </div>
+
+    <div class="con-fav">
+        <div class="card-fav">
+            <img src="akza.png" alt="" id="fav">
+            <img src="hakuji.png" alt="" id="hakuji">
+            <div class="con-favBtn">
+                <audio id="sfx">
+                    <source src="akaza-donooo.mp3">
+                </audio>
+                <button class="btn-fav" onclick="mainkan()">▶</button>
+
+            </div>
+        </div>
+    </div>
+    <div class="head-footer">
+        <div class="con-footer">
+            <p>WEB Dev : Muhammad Rafa Firdaus @</p>
+        </div>
+    </div>
+
+
+
+    <audio id="sound">
+        <source src="demon-slayer-biwa-sound.mp3">
+    </audio>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
